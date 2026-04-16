@@ -1,0 +1,6 @@
+Elinizin Toplam Değeri: 21'e ne kadar yakınsanız "Stand" (Dur) ihtimali o kadar yükselir.
+Kurpiyerin Açık Kartı: Kurpiyerin kartı 2, 3, 4, 5 veya 6 ise, kurpiyerin batma (bust) ihtimali çok yüksektir.
+ Bu durumda eliniz düşük olsa bile sistem size "DUR" diyebilir, çünkü kurpiyerin kendi kendine kaybetmesini beklemek daha mantıklıdır.
+Kalan Kartlar: Rastgele kart dağılımı yerine destedeki mevcut durumu göz önüne alarak simülasyon yapar.
+Özetle; sistem bir "kumarbaz içgüdüsüyle" değil, binlerce hayali oyunun sonuçlarını saniyeler içinde yarıştırarak hangisinde 
+daha fazla galibiyet çıktıysa onu önerir.
